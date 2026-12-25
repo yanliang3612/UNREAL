@@ -29,12 +29,6 @@
   <em>UNREAL: Unlabeled Nodes Retrieval and Labeling for Heavily-Imbalanced Node Classification</em> (arXiv 2023)
 </p>
 
-<p align="center">
-  <strong>Correction notice</strong><br />
-  We found some numerical errors and typos in the camera-ready version of our paper submitted to NeurIPS 2025.
-  We have submitted a revised manuscript to arXiv. Please refer to
-  <a href="https://arxiv.org/abs/2303.10371">the latest arXiv version</a> for the corrections.
-</p>
 
 <p align="center">
   <a href="mailto:yanliangfdu@gmail.com">
