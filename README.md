@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://divinyan.com/UNREAL/"><img src="https://img.shields.io/badge/Project-Page-2F80ED" alt="Project Page" /></a>
-  <a href="https://openreview.net/forum?id=BND9CutZf6"><img src="https://img.shields.io/badge/Paper-NeurIPS_2025-B31B1B" alt="NeurIPS 2025 Paper" /></a>
   <a href="https://arxiv.org/abs/2303.10371"><img src="https://img.shields.io/badge/arXiv-2303.10371-B31B1B" alt="arXiv" /></a>
+  <a href="https://openreview.net/forum?id=BND9CutZf6"><img src="https://img.shields.io/badge/Paper-NeurIPS_2025-B31B1B" alt="NeurIPS 2025 Paper" /></a>
 </p>
 
 <p align="center">
