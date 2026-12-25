@@ -33,7 +33,7 @@
   <strong>Correction notice</strong><br />
   We found some numerical errors and typos in the camera-ready version of our paper submitted to NeurIPS 2025.
   We have submitted a revised manuscript to arXiv. Please refer to
-  <a href="https://arxiv.org/abs/2303.10371">the latest arXiv version</a> (v5 or later) for the corrections.
+  <a href="https://arxiv.org/abs/2303.10371">the latest arXiv version</a> for the corrections.
 </p>
 
 <p align="center">
